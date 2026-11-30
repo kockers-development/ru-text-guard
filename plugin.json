@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ru-text-guard",
+  "displayName": "Ru Text Guard",
+  "version": "1.0.0",
+  "description": "Проверяет русские интерфейсные тексты и документацию на грамотность, типографику и живой UX-язык через скиллы и хук PreInvocation.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Kockers Development",
+    "url": "https://github.com/kockers-development"
+  },
+  "homepage": "https://github.com/kockers-development/ru-text-guard",
+  "repository": "https://github.com/kockers-development/ru-text-guard",
+  "license": "MIT",
+  "skills": "skills",
+  "agents": "agents",
+  "hooks": "hooks.json",
+  "keywords": [
+    "plugin",
+    "hook",
+    "rules",
+    "antigravity",
+    "ru-text",
+    "ux-copy"
+  ]
+}

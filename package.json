@@ -1,0 +1,14 @@
+{
+  "name": "@kockers-development/ru-text-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Хук и набор скиллов для проверки русских текстов интерфейса, ошибок, README и коммитов.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node test/selftest.cjs && node --test test/hook.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

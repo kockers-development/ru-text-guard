@@ -1,0 +1,11 @@
+{
+  "ru-text-guard": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./dist/hook.mjs pre-invocation",
+        "timeout": 5
+      }
+    ]
+  }
+}
